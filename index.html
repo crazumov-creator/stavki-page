@@ -134,7 +134,7 @@ footer b{color:var(--ink-dim); font-weight:600}
     <h1>Окно ставок</h1>
     <div class="sub">Честная цена матча и минимальный коэффициент, при котором
       ставка выгодна. Сравни с ценой в своей БК.</div>
-    <div class="stamp">снимок 29.11 22:37 &middot; банк 2500 ₽ &middot; ставка 62.50 ₽</div>
+    <div class="stamp">снимок 30.11 15:01 &middot; банк 2500 ₽ &middot; ставка 62.50 ₽</div>
   </header>
 
   <div class="stale" id="stale" style="display:none"></div>
@@ -167,7 +167,7 @@ footer b{color:var(--ink-dim); font-weight:600}
 </div>
 
 <script>
-const DATA = [{"t": "2026-11-30T20:00:00Z", "m": "Espanyol - Getafe", "o": "Draw", "f": 3.38, "p": 3.44, "s": 2.2, "l": "Ла Лига", "r": "Pinnacle", "mv": -1, "mh": 24}, {"t": "2026-11-30T16:30:00Z", "m": "FC Fakel Voronezh - Spartak Moscow", "o": "Spartak Moscow", "f": 1.57, "p": 1.6, "s": 1.1, "l": "soccer_russia_premier_league", "r": "Pinnacle", "mv": 0, "mh": 24}, {"t": "2026-11-30T20:00:00Z", "m": "Espanyol - Getafe", "o": "Espanyol", "f": 2.0, "p": 2.04, "s": 0.9, "l": "Ла Лига", "r": "Pinnacle", "mv": 5, "mh": 24}, {"t": "2026-12-01T20:00:00Z", "m": "Coventry City - Ipswich Town", "o": "Draw", "f": 3.78, "p": 3.85, "s": -0.7, "l": "АПЛ", "r": "Pinnacle", "mv": null, "mh": null}, {"t": "2026-12-01T20:00:00Z", "m": "Coventry City - Ipswich Town", "o": "Ipswich Town", "f": 3.2, "p": 3.27, "s": -1.0, "l": "АПЛ", "r": "Pinnacle", "mv": null, "mh": null}, {"t": "2026-12-01T20:00:00Z", "m": "Coventry City - Ipswich Town", "o": "Coventry City", "f": 2.37, "p": 2.41, "s": -1.5, "l": "АПЛ", "r": "Pinnacle", "mv": null, "mh": null}, {"t": "2026-11-30T16:30:00Z", "m": "FC Fakel Voronezh - Spartak Moscow", "o": "Draw", "f": 4.53, "p": 4.62, "s": -4.7, "l": "soccer_russia_premier_league", "r": "Pinnacle", "mv": 0, "mh": 24}, {"t": "2026-11-30T20:00:00Z", "m": "Espanyol - Getafe", "o": "Getafe", "f": 4.89, "p": 4.99, "s": -5.0, "l": "Ла Лига", "r": "Pinnacle", "mv": -10, "mh": 24}], CFG = {"thr": 2.0, "thrMax": 15.0, "move": 8.0, "stake": 62.5, "built": 1795991857};
+const DATA = [{"t": "2026-12-01T20:00:00Z", "m": "Coventry City - Ipswich Town", "o": "Draw", "f": 3.55, "p": 3.62, "s": 6.9, "l": "АПЛ", "r": "Pinnacle", "mv": 6, "mh": 16}, {"t": "2026-11-30T20:00:00Z", "m": "Espanyol - Getafe", "o": "Draw", "f": 3.26, "p": 3.33, "s": 2.1, "l": "Ла Лига", "r": "Pinnacle", "mv": 3, "mh": 41}, {"t": "2026-11-30T16:30:00Z", "m": "FC Fakel Voronezh - Spartak Moscow", "o": "Spartak Moscow", "f": 1.57, "p": 1.6, "s": 1.4, "l": "soccer_russia_premier_league", "r": "Pinnacle", "mv": 0, "mh": 41}, {"t": "2026-11-30T20:00:00Z", "m": "Espanyol - Getafe", "o": "Espanyol", "f": 2.16, "p": 2.2, "s": -1.8, "l": "Ла Лига", "r": "Pinnacle", "mv": -2, "mh": 41}, {"t": "2026-11-30T20:00:00Z", "m": "Espanyol - Getafe", "o": "Getafe", "f": 4.34, "p": 4.43, "s": -2.1, "l": "Ла Лига", "r": "Pinnacle", "mv": 2, "mh": 41}, {"t": "2026-12-01T20:00:00Z", "m": "Coventry City - Ipswich Town", "o": "Ipswich Town", "f": 3.12, "p": 3.18, "s": -2.5, "l": "АПЛ", "r": "Pinnacle", "mv": 3, "mh": 16}, {"t": "2026-12-01T20:00:00Z", "m": "Coventry City - Ipswich Town", "o": "Coventry City", "f": 2.51, "p": 2.56, "s": -2.9, "l": "АПЛ", "r": "Pinnacle", "mv": -6, "mh": 16}, {"t": "2026-11-30T16:30:00Z", "m": "FC Fakel Voronezh - Spartak Moscow", "o": "Draw", "f": 4.52, "p": 4.61, "s": -4.6, "l": "soccer_russia_premier_league", "r": "Pinnacle", "mv": 0, "mh": 41}], CFG = {"thr": 2.0, "thrMax": 15.0, "move": 8.0, "stake": 62.5, "built": 1796050897};
 const fmt = n => n.toFixed(2);
 
 function timeLabel(iso){
