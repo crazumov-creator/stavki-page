@@ -134,7 +134,7 @@ footer b{color:var(--ink-dim); font-weight:600}
     <h1>Окно ставок</h1>
     <div class="sub">Честная цена матча и минимальный коэффициент, при котором
       ставка выгодна. Сравни с ценой в своей БК.</div>
-    <div class="stamp">снимок 14.12 06:18 &middot; банк 2500 ₽ &middot; ставка 62.50 ₽</div>
+    <div class="stamp">снимок 14.12 20:33 &middot; банк 2500 ₽ &middot; ставка 62.50 ₽</div>
   </header>
 
   <div class="stale" id="stale" style="display:none"></div>
@@ -167,7 +167,7 @@ footer b{color:var(--ink-dim); font-weight:600}
 </div>
 
 <script>
-const DATA = [{"t": "2026-12-14T20:00:00Z", "m": "Hull City - Tottenham Hotspur", "o": "Hull City", "f": 4.5, "p": 4.59, "s": 4.4, "l": "АПЛ", "r": "Pinnacle", "mv": 6, "mh": 24}, {"t": "2026-12-14T20:00:00Z", "m": "Hull City - Tottenham Hotspur", "o": "Draw", "f": 3.71, "p": 3.78, "s": 3.8, "l": "АПЛ", "r": "Pinnacle", "mv": 4, "mh": 24}, {"t": "2026-12-14T20:00:00Z", "m": "Espanyol - Celta Vigo", "o": "Draw", "f": 3.26, "p": 3.33, "s": 0.9, "l": "Ла Лига", "r": "Pinnacle", "mv": 1, "mh": 24}, {"t": "2026-12-14T20:00:00Z", "m": "Espanyol - Celta Vigo", "o": "Espanyol", "f": 2.71, "p": 2.77, "s": -1.5, "l": "Ла Лига", "r": "Pinnacle", "mv": 0, "mh": 24}, {"t": "2026-12-14T20:00:00Z", "m": "Espanyol - Celta Vigo", "o": "Celta Vigo", "f": 3.08, "p": 3.14, "s": -2.6, "l": "Ла Лига", "r": "Pinnacle", "mv": -1, "mh": 24}, {"t": "2026-12-14T20:00:00Z", "m": "Hull City - Tottenham Hotspur", "o": "Tottenham Hotspur", "f": 1.97, "p": 2.01, "s": -3.0, "l": "АПЛ", "r": "Pinnacle", "mv": -4, "mh": 24}], CFG = {"thr": 2.0, "thrMax": 15.0, "move": 8.0, "stake": 62.5, "built": 1797229106};
+const DATA = [], CFG = {"thr": 2.0, "thrMax": 15.0, "move": 8.0, "stake": 62.5, "built": 1797280410};
 const fmt = n => n.toFixed(2);
 
 function timeLabel(iso){
