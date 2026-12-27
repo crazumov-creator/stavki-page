@@ -134,7 +134,7 @@ footer b{color:var(--ink-dim); font-weight:600}
     <h1>Окно ставок</h1>
     <div class="sub">Честная цена матча и минимальный коэффициент, при котором
       ставка выгодна. Сравни с ценой в своей БК.</div>
-    <div class="stamp">снимок 26.12 20:01 &middot; банк 2500 ₽ &middot; ставка 62.50 ₽</div>
+    <div class="stamp">снимок 27.12 10:59 &middot; банк 2500 ₽ &middot; ставка 62.50 ₽</div>
   </header>
 
   <div class="stale" id="stale" style="display:none"></div>
@@ -167,7 +167,7 @@ footer b{color:var(--ink-dim); font-weight:600}
 </div>
 
 <script>
-const DATA = [{"t": "2026-12-27T14:00:00Z", "m": "Coventry City - Chelsea", "o": "Coventry City", "f": 5.04, "p": 5.14, "s": 3.2, "l": "АПЛ", "r": "Pinnacle", "mv": -1, "mh": 23}, {"t": "2026-12-27T19:00:00Z", "m": "Crystal Palace - Arsenal", "o": "Arsenal", "f": 1.43, "p": 1.46, "s": 2.1, "l": "АПЛ", "r": "Pinnacle", "mv": 0, "mh": 23}, {"t": "2026-12-27T16:30:00Z", "m": "Manchester United - Nottingham Forest", "o": "Nottingham Forest", "f": 3.52, "p": 3.58, "s": 1.3, "l": "АПЛ", "r": "Pinnacle", "mv": 5, "mh": 23}, {"t": "2026-12-27T14:00:00Z", "m": "Coventry City - Chelsea", "o": "Chelsea", "f": 1.71, "p": 1.75, "s": 1.1, "l": "АПЛ", "r": "Pinnacle", "mv": 0, "mh": 23}, {"t": "2026-12-27T14:00:00Z", "m": "Coventry City - Chelsea", "o": "Draw", "f": 4.6, "p": 4.69, "s": 0.0, "l": "АПЛ", "r": "Pinnacle", "mv": 1, "mh": 23}, {"t": "2026-12-27T16:30:00Z", "m": "Manchester United - Nottingham Forest", "o": "Draw", "f": 3.9, "p": 3.98, "s": 0.0, "l": "АПЛ", "r": "Pinnacle", "mv": 2, "mh": 23}, {"t": "2026-12-27T19:00:00Z", "m": "Crystal Palace - Arsenal", "o": "Draw", "f": 5.39, "p": 5.5, "s": -2.6, "l": "АПЛ", "r": "Pinnacle", "mv": 1, "mh": 23}, {"t": "2026-12-27T16:30:00Z", "m": "Manchester United - Nottingham Forest", "o": "Manchester United", "f": 2.18, "p": 2.22, "s": -3.1, "l": "АПЛ", "r": "Pinnacle", "mv": -4, "mh": 23}], CFG = {"thr": 2.0, "thrMax": 15.0, "move": 8.0, "stake": 62.5, "built": 1798315291};
+const DATA = [{"t": "2026-12-27T19:00:00Z", "m": "Crystal Palace - Arsenal", "o": "Arsenal", "f": 1.42, "p": 1.45, "s": 2.9, "l": "АПЛ", "r": "Pinnacle", "mv": 1, "mh": 38}, {"t": "2026-12-27T14:00:00Z", "m": "Coventry City - Chelsea", "o": "Coventry City", "f": 5.41, "p": 5.51, "s": 1.7, "l": "АПЛ", "r": "Pinnacle", "mv": -7, "mh": 38}, {"t": "2026-12-27T14:00:00Z", "m": "Coventry City - Chelsea", "o": "Chelsea", "f": 1.7, "p": 1.73, "s": 1.4, "l": "АПЛ", "r": "Pinnacle", "mv": 1, "mh": 38}, {"t": "2026-12-27T16:30:00Z", "m": "Manchester United - Nottingham Forest", "o": "Nottingham Forest", "f": 3.59, "p": 3.67, "s": -0.4, "l": "АПЛ", "r": "Pinnacle", "mv": 3, "mh": 38}, {"t": "2026-12-27T14:00:00Z", "m": "Coventry City - Chelsea", "o": "Draw", "f": 4.43, "p": 4.52, "s": -0.7, "l": "АПЛ", "r": "Pinnacle", "mv": 5, "mh": 38}, {"t": "2026-12-27T16:30:00Z", "m": "Manchester United - Nottingham Forest", "o": "Draw", "f": 3.81, "p": 3.88, "s": -0.9, "l": "АПЛ", "r": "Pinnacle", "mv": 4, "mh": 38}, {"t": "2026-12-27T16:30:00Z", "m": "Manchester United - Nottingham Forest", "o": "Manchester United", "f": 2.18, "p": 2.22, "s": -1.8, "l": "АПЛ", "r": "Pinnacle", "mv": -4, "mh": 38}, {"t": "2026-12-27T19:00:00Z", "m": "Crystal Palace - Arsenal", "o": "Draw", "f": 5.31, "p": 5.42, "s": -4.0, "l": "АПЛ", "r": "Pinnacle", "mv": 3, "mh": 38}], CFG = {"thr": 2.0, "thrMax": 15.0, "move": 8.0, "stake": 62.5, "built": 1798369180};
 const fmt = n => n.toFixed(2);
 
 function timeLabel(iso){
